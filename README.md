@@ -40,9 +40,9 @@ For a design role or a product you're building, [let's talk](https://www.hirahul
 <!-- VIDEOS:START -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=b1kym5XhMpw"><img src="https://i.ytimg.com/vi/b1kym5XhMpw/mqdefault.jpg" alt="" width="100%"></a><br><a href="https://www.youtube.com/watch?v=b1kym5XhMpw">Building AgentUX 01: Defining the Job to Be Done</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=GfpRSkxmHCU"><img src="https://i.ytimg.com/vi/GfpRSkxmHCU/mqdefault.jpg" alt="" width="100%"></a><br><a href="https://www.youtube.com/watch?v=GfpRSkxmHCU">I Built 27 Apps. Now I’m Focusing on Just Two | Week 5 + 6</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=cPpSCCZ__-E"><img src="https://i.ytimg.com/vi/cPpSCCZ__-E/mqdefault.jpg" alt="" width="100%"></a><br><a href="https://www.youtube.com/watch?v=cPpSCCZ__-E">Mac Storage Full? Try This Free AI Skill</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=1oJOigrK4hk"><img src="https://i.ytimg.com/vi/1oJOigrK4hk/mqdefault.jpg" alt="" width="100%"></a><br><a href="https://www.youtube.com/watch?v=1oJOigrK4hk">I Reviewed @Sahi_HQ  Landing Page: What I’d Change</a></td>
 </tr>
 </table>
 <!-- VIDEOS:END -->
